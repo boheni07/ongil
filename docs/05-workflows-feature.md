@@ -1,4 +1,4 @@
-# 기능별 워크플로우 — OnDol 플랫폼
+﻿# 기능별 워크플로우 — 온길 플랫폼
 
 > Mermaid flowchart 형식
 >

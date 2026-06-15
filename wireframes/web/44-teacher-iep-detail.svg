@@ -1,4 +1,4 @@
-<svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg">
+﻿<svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg">
   <!-- T-12 · ST-03 IEP Detail · Web 1440×900 -->
   <text x="8" y="14" font-family="Arial" font-size="10" fill="#9CA3AF">T-12 · ST-03 IEP Detail · Web 1440×900</text>
   <rect width="1440" height="900" fill="#F9FAFB"/>
@@ -6,7 +6,7 @@
   <!-- Sidebar collapsed -->
   <rect width="64" height="900" fill="#F5F5F5"/>
   <rect width="64" height="64" fill="#FFFFFF"/>
-  <text x="32" y="42" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#2E5FA8">온</text>
+  <text x="32" y="42" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#065F46">온</text>
 
   <!-- Header -->
   <rect x="64" width="1376" height="64" fill="#FFFFFF"/><line x1="64" y1="64" x2="1440" y2="64" stroke="#E5E7EB"/>
@@ -15,12 +15,12 @@
   <text x="1186" y="36" text-anchor="middle" font-family="Arial" font-size="12" fill="#374151">⬇ PDF</text>
   <rect x="1236" y="16" width="84" height="32" rx="6" fill="#FFFFFF" stroke="#D1D5DB"/>
   <text x="1278" y="36" text-anchor="middle" font-family="Arial" font-size="12" fill="#374151">점검 →</text>
-  <rect x="1328" y="16" width="80" height="32" rx="6" fill="#2E5FA8"/>
+  <rect x="1328" y="16" width="80" height="32" rx="6" fill="#065F46"/>
   <text x="1368" y="36" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="white">수정</text>
 
   <!-- Hero -->
-  <rect x="96" y="96" width="1312" height="120" rx="16" fill="#EEF4FD"/>
-  <text x="120" y="124" font-family="Arial" font-size="12" font-weight="bold" fill="#2E5FA8">📚 개별화교육계획 (EDU-001)</text>
+  <rect x="96" y="96" width="1312" height="120" rx="16" fill="#E1F5EE"/>
+  <text x="120" y="124" font-family="Arial" font-size="12" font-weight="bold" fill="#065F46">📚 개별화교육계획 (EDU-001)</text>
   <text x="120" y="158" font-family="Arial" font-size="22" font-weight="bold" fill="#111827">이온돌 (고3, 자폐 2급) — 2026학년도 1학기 IEP</text>
   <text x="120" y="182" font-family="Arial" font-size="13" fill="#374151">학교: ○○특수학교 · 작성: 이특수교사 · 회의일: 2026-02-26 · 참석자 5명</text>
   <text x="120" y="202" font-family="Arial" font-size="11" fill="#6B7280">기간: 2026.03.01 ~ 2026.07.20 (1학기) · 점검: 6/13 임박</text>
@@ -28,7 +28,7 @@
   <!-- Progress strip -->
   <rect x="1184" y="120" width="200" height="80" rx="12" fill="#FFFFFF"/>
   <text x="1284" y="146" text-anchor="middle" font-family="Arial" font-size="11" fill="#6B7280">전체 진행률</text>
-  <text x="1284" y="178" text-anchor="middle" font-family="Arial" font-size="28" font-weight="bold" fill="#2E5FA8">75%</text>
+  <text x="1284" y="178" text-anchor="middle" font-family="Arial" font-size="28" font-weight="bold" fill="#065F46">75%</text>
   <text x="1284" y="194" text-anchor="middle" font-family="Arial" font-size="10" fill="#22A06B">↑ 지난 점검 +12%p</text>
 
   <!-- Two columns: areas (left, larger) + sidebar (right) -->
@@ -38,7 +38,7 @@
   <g>
     <!-- Area 1 -->
     <rect x="96" y="262" width="884" height="120" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
-    <rect x="96" y="262" width="6" height="120" fill="#2E5FA8"/>
+    <rect x="96" y="262" width="6" height="120" fill="#065F46"/>
     <text x="120" y="290" font-family="Arial" font-size="14" font-weight="bold" fill="#111827">의사소통</text>
     <text x="120" y="312" font-family="Arial" font-size="12" fill="#6B7280">목표: 일상 상황에서 그림카드와 단어를 결합해 5어절 의사 표현</text>
     <text x="120" y="334" font-family="Arial" font-size="11" fill="#374151">현재: 3-4어절 의사 표현 가능 (단어+그림카드)</text>
@@ -50,27 +50,27 @@
 
     <!-- Area 2 -->
     <rect x="96" y="394" width="884" height="120" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
-    <rect x="96" y="394" width="6" height="120" fill="#2E5FA8"/>
+    <rect x="96" y="394" width="6" height="120" fill="#065F46"/>
     <text x="120" y="422" font-family="Arial" font-size="14" font-weight="bold" fill="#111827">자기결정</text>
     <text x="120" y="444" font-family="Arial" font-size="12" fill="#6B7280">목표: 일상 선택 상황에서 그림카드를 활용해 자기결정 의사 표현</text>
     <text x="120" y="466" font-family="Arial" font-size="11" fill="#374151">현재: 선택지 2개 중 1개 선택 가능 (음식·활동)</text>
     <text x="120" y="486" font-family="Arial" font-size="11" fill="#276B4C">단기 목표 (Q1): 5가지 선택 상황 정착 → 달성 ✓</text>
     <text x="120" y="504" font-family="Arial" font-size="11" fill="#B56F10">단기 목표 (Q2): 3개 선택지 → 진행 중 60%</text>
     <rect x="836" y="428" width="120" height="6" rx="3" fill="#E5E7EB"/>
-    <rect x="836" y="428" width="96" height="6" rx="3" fill="#2E5FA8"/>
-    <text x="896" y="452" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#2E5FA8">80%</text>
+    <rect x="836" y="428" width="96" height="6" rx="3" fill="#065F46"/>
+    <text x="896" y="452" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#065F46">80%</text>
 
     <!-- Area 3 -->
     <rect x="96" y="526" width="884" height="120" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
-    <rect x="96" y="526" width="6" height="120" fill="#2E5FA8"/>
+    <rect x="96" y="526" width="6" height="120" fill="#065F46"/>
     <text x="120" y="554" font-family="Arial" font-size="14" font-weight="bold" fill="#111827">지역사회 참여</text>
     <text x="120" y="576" font-family="Arial" font-size="12" fill="#6B7280">목표: 지역 도서관·공원 등 지역사회 활동 안정적 참여</text>
     <text x="120" y="598" font-family="Arial" font-size="11" fill="#374151">현재: 활동지원사 동반 외출 시 안정적</text>
     <text x="120" y="618" font-family="Arial" font-size="11" fill="#276B4C">단기 목표 (Q1): 월 8회 지역사회 외출 → 달성 ✓</text>
     <text x="120" y="636" font-family="Arial" font-size="11" fill="#374151">단기 목표 (Q2): 도서관 자기주도 이용 → 진행 중 65%</text>
     <rect x="836" y="560" width="120" height="6" rx="3" fill="#E5E7EB"/>
-    <rect x="836" y="560" width="90" height="6" rx="3" fill="#2E5FA8"/>
-    <text x="896" y="584" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#2E5FA8">75%</text>
+    <rect x="836" y="560" width="90" height="6" rx="3" fill="#065F46"/>
+    <text x="896" y="584" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#065F46">75%</text>
 
     <!-- Area 4 -->
     <rect x="96" y="658" width="884" height="120" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>

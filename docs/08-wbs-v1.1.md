@@ -1,4 +1,4 @@
-# WBS (Work Breakdown Structure) — OnDol 플랫폼
+﻿# WBS (Work Breakdown Structure) — 온길 플랫폼
 
 > 버전: v1.1 (정본 SSOT) | 작성일: 2026-06-14 (개정: 2026-06-14 — 개인정보 거버넌스 정합)
 > 분해 원칙: 기능의 최소 단위 (CRUD 각각 C/R-단건/R-목록/U/D 별도 작업)
@@ -90,7 +90,7 @@ Phase 19  CI/CD·배포                → Phase 0 파이프라인 완성
 
 | ID | 작업 | 산출물 | 공수 | P | 세부사항 | AI 프롬프트 | 담당자 |
 |----|------|-------|:---:|:---:| :-------- | :-------- | :----: |
-| 0.1 | Git 저장소 초기화 + .gitignore + README | 빈 저장소 | XS | P0 | 모노레포 Git 저장소 초기화. .gitignore(node_modules·.env·빌드 산출물·.expo), README에 서비스 개요·로컬 실행법·환경 구성 명시. 참고: CLAUDE.md(하네스 정의) | `프로젝트 루트에 모노레포 Git 저장소를 초기화하세요. .gitignore에 node_modules·.env*·빌드 산출물·.expo를 추가하고, README.md에 OnDol 서비스 개요·로컬 실행법·환경 구성을 작성하세요. CLAUDE.md 하네스 정의를 참고하세요.` | PL |
+| 0.1 | Git 저장소 초기화 + .gitignore + README | 빈 저장소 | XS | P0 | 모노레포 Git 저장소 초기화. .gitignore(node_modules·.env·빌드 산출물·.expo), README에 서비스 개요·로컬 실행법·환경 구성 명시. 참고: CLAUDE.md(하네스 정의) | `프로젝트 루트에 모노레포 Git 저장소를 초기화하세요. .gitignore에 node_modules·.env*·빌드 산출물·.expo를 추가하고, README.md에 온길 서비스 개요·로컬 실행법·환경 구성을 작성하세요. CLAUDE.md 하네스 정의를 참고하세요.` | PL |
 | 0.2 | 기술 스택 확정 문서 작성 | docs/10-tech-stack.md | S | P0 | 프론트(Next.js App Router)·모바일(Expo RN)·백엔드(Supabase/bkend.ai)·DB(PostgreSQL+RLS) 스택 확정 및 근거 문서화. 참고: docs/02-data-specification.md, docs/03-erd.md, docs/10-tech-stack.md | `docs/10-tech-stack.md에 기술 스택 확정 문서를 작성/갱신하세요. 프론트 Next.js App Router·모바일 Expo RN·백엔드 Supabase·DB PostgreSQL+RLS·서버상태 TanStack Query·폼 RHF+Zod·이메일 Resend를 근거와 함께 정리하세요. docs/02·03을 참고하세요.` | PL |
 | 0.3 | Next.js (App Router) 프로젝트 부팅 | apps/web | S | P0 | apps/web 에 Next.js App Router 프로젝트 부팅(라우팅·서버컴포넌트 구조). 참고: docs/06-information-architecture.md §4 반응형 웹 IA | `apps/web에 Next.js App Router 프로젝트를 부팅하세요. 라우팅·서버컴포넌트 구조를 docs/06-information-architecture.md §4 반응형 웹 IA에 맞춰 구성하고, 루트 레이아웃 렌더 스모크 테스트를 Vitest로 작성하세요.` | PL |
 | 0.4 | React Native (Expo) 프로젝트 부팅 | apps/mobile | S | P0 | apps/mobile 에 Expo 기반 RN 앱 부팅(네비게이션 스택·탭). 참고: docs/06-information-architecture.md §5 모바일 앱 IA | `apps/mobile에 Expo 기반 RN 앱을 부팅하세요. 네비게이션 스택·탭 구조를 docs/06-information-architecture.md §5 모바일 앱 IA에 맞춰 구성하고, 루트 컴포넌트 렌더 Jest 테스트를 작성하세요.` | PL |

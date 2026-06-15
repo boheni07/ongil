@@ -1,4 +1,4 @@
-<svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg">
+﻿<svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg">
   <!-- G-50 · ST-11 Settings · Web 1440×900 -->
   <text x="8" y="14" font-family="Arial" font-size="10" fill="#9CA3AF">G-50 · ST-11 Settings · Web 1440×900</text>
   <rect width="1440" height="900" fill="#F9FAFB"/>
@@ -7,7 +7,7 @@
   <rect width="240" height="900" fill="#F5F5F5"/>
   <rect width="240" height="64" fill="#FFFFFF"/>
   <line x1="0" y1="64" x2="240" y2="64" stroke="#E5E7EB"/>
-  <text x="24" y="42" font-family="Arial" font-size="18" font-weight="bold" fill="#3B7D8E">온돌</text>
+  <text x="24" y="42" font-family="Arial" font-size="18" font-weight="bold" fill="#065F46">온길</text>
   <circle cx="32" cy="86" r="7" fill="#D1D5DB"/>
   <text x="52" y="91" font-family="Arial" font-size="13" fill="#374151">홈</text>
   <circle cx="32" cy="130" r="7" fill="#D1D5DB"/>
@@ -22,11 +22,11 @@
   <text x="52" y="311" font-family="Arial" font-size="13" fill="#374151">알림</text>
   <line x1="16" y1="820" x2="224" y2="820" stroke="#E5E7EB"/>
   <!-- Settings active -->
-  <rect y="828" width="240" height="44" fill="#EEF4FD"/>
-  <rect y="828" width="3" height="44" fill="#3B7D8E"/>
-  <circle cx="32" cy="850" r="7" fill="#4377C0"/>
-  <text x="52" y="855" font-family="Arial" font-size="13" font-weight="bold" fill="#2E5FA8">설정</text>
-  <circle cx="32" cy="878" r="18" fill="#3B7D8E"/>
+  <rect y="828" width="240" height="44" fill="#E1F5EE"/>
+  <rect y="828" width="3" height="44" fill="#065F46"/>
+  <circle cx="32" cy="850" r="7" fill="#0F6E56"/>
+  <text x="52" y="855" font-family="Arial" font-size="13" font-weight="bold" fill="#065F46">설정</text>
+  <circle cx="32" cy="878" r="18" fill="#065F46"/>
   <text x="32" y="884" text-anchor="middle" font-family="Arial" font-size="12" fill="white">김</text>
   <text x="58" y="878" font-family="Arial" font-size="12" font-weight="bold" fill="#374151">김보호자</text>
 
@@ -35,7 +35,7 @@
   <line x1="240" y1="64" x2="1440" y2="64" stroke="#E5E7EB"/>
   <text x="272" y="30" font-family="Arial" font-size="11" fill="#9CA3AF">홈 / 설정</text>
   <text x="272" y="50" font-family="Arial" font-size="15" font-weight="bold" fill="#111827">설정</text>
-  <circle cx="1146" cy="32" r="20" fill="#3B7D8E"/>
+  <circle cx="1146" cy="32" r="20" fill="#065F46"/>
   <text x="1146" y="38" text-anchor="middle" font-family="Arial" font-size="13" fill="white">김</text>
 
   <!-- ═══ SETTINGS SUB-NAV (left, x=240, w=260) ═══ -->
@@ -44,9 +44,9 @@
 
   <!-- Sub-nav items -->
   <!-- Profile active -->
-  <rect x="240" y="80" width="260" height="44" fill="#EEF4FD"/>
-  <rect x="240" y="80" width="3" height="44" fill="#3B7D8E"/>
-  <text x="272" y="107" font-family="Arial" font-size="13" font-weight="bold" fill="#2E5FA8">내 프로필</text>
+  <rect x="240" y="80" width="260" height="44" fill="#E1F5EE"/>
+  <rect x="240" y="80" width="3" height="44" fill="#065F46"/>
+  <text x="272" y="107" font-family="Arial" font-size="13" font-weight="bold" fill="#065F46">내 프로필</text>
   <!-- Other items -->
   <text x="272" y="151" font-family="Arial" font-size="13" fill="#374151">알림 설정</text>
   <text x="272" y="195" font-family="Arial" font-size="13" fill="#374151">보안 / 비밀번호</text>
@@ -55,7 +55,7 @@
   <text x="272" y="327" font-family="Arial" font-size="13" fill="#374151">당사자 관리</text>
   <text x="272" y="371" font-family="Arial" font-size="13" fill="#374151">언어 / 지역</text>
   <line x1="256" y1="395" x2="484" y2="395" stroke="#E5E7EB"/>
-  <text x="272" y="423" font-family="Arial" font-size="12" fill="#6B7280">OnDol 정보</text>
+  <text x="272" y="423" font-family="Arial" font-size="12" fill="#6B7280">온길 정보</text>
   <text x="272" y="455" font-family="Arial" font-size="12" fill="#6B7280">개인정보처리방침</text>
   <text x="272" y="487" font-family="Arial" font-size="12" fill="#6B7280">서비스 이용약관</text>
   <text x="272" y="519" font-family="Arial" font-size="12" fill="#6B7280">버전 1.0.0</text>
@@ -69,13 +69,13 @@
 
   <!-- Profile card -->
   <rect x="532" y="120" width="880" height="140" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
-  <circle cx="592" cy="190" r="40" fill="#3B7D8E"/>
+  <circle cx="592" cy="190" r="40" fill="#065F46"/>
   <text x="592" y="197" text-anchor="middle" font-family="Arial" font-size="22" fill="white">김</text>
   <rect x="618" y="160" width="88" height="28" rx="8" fill="#F9FAFB" stroke="#E5E7EB"/>
   <text x="662" y="179" text-anchor="middle" font-family="Arial" font-size="12" fill="#374151">사진 변경</text>
   <text x="724" y="165" font-family="Arial" font-size="18" font-weight="bold" fill="#111827">김보호자</text>
-  <rect x="724" y="174" width="48" height="20" rx="10" fill="#EEF4FD"/>
-  <text x="748" y="188" text-anchor="middle" font-family="Arial" font-size="11" fill="#2E5FA8">보호자</text>
+  <rect x="724" y="174" width="48" height="20" rx="10" fill="#E1F5EE"/>
+  <text x="748" y="188" text-anchor="middle" font-family="Arial" font-size="11" fill="#065F46">보호자</text>
   <text x="724" y="210" font-family="Arial" font-size="13" fill="#6B7280">guardian@example.com</text>
   <text x="724" y="230" font-family="Arial" font-size="13" fill="#6B7280">010-1234-5678</text>
   <rect x="1320" y="148" width="76" height="32" rx="8" fill="#F3F4F6" stroke="#E5E7EB"/>
@@ -88,22 +88,22 @@
   <!-- Info rows -->
   <text x="532" y="332" font-family="Arial" font-size="12" fill="#9CA3AF">이름</text>
   <text x="720" y="332" font-family="Arial" font-size="13" fill="#374151">김보호자</text>
-  <text x="1400" y="332" text-anchor="end" font-family="Arial" font-size="12" fill="#3B7D8E">수정</text>
+  <text x="1400" y="332" text-anchor="end" font-family="Arial" font-size="12" fill="#065F46">수정</text>
   <line x1="532" y1="346" x2="1412" y2="346" stroke="#F3F4F6"/>
 
   <text x="532" y="374" font-family="Arial" font-size="12" fill="#9CA3AF">이메일</text>
   <text x="720" y="374" font-family="Arial" font-size="13" fill="#374151">guardian@example.com</text>
-  <text x="1400" y="374" text-anchor="end" font-family="Arial" font-size="12" fill="#3B7D8E">수정</text>
+  <text x="1400" y="374" text-anchor="end" font-family="Arial" font-size="12" fill="#065F46">수정</text>
   <line x1="532" y1="388" x2="1412" y2="388" stroke="#F3F4F6"/>
 
   <text x="532" y="416" font-family="Arial" font-size="12" fill="#9CA3AF">전화번호</text>
   <text x="720" y="416" font-family="Arial" font-size="13" fill="#374151">010-1234-5678</text>
-  <text x="1400" y="416" text-anchor="end" font-family="Arial" font-size="12" fill="#3B7D8E">수정</text>
+  <text x="1400" y="416" text-anchor="end" font-family="Arial" font-size="12" fill="#065F46">수정</text>
   <line x1="532" y1="430" x2="1412" y2="430" stroke="#F3F4F6"/>
 
   <text x="532" y="458" font-family="Arial" font-size="12" fill="#9CA3AF">소속 기관</text>
   <text x="720" y="458" font-family="Arial" font-size="13" fill="#374151">— (없음)</text>
-  <text x="1400" y="458" text-anchor="end" font-family="Arial" font-size="12" fill="#3B7D8E">입력</text>
+  <text x="1400" y="458" text-anchor="end" font-family="Arial" font-size="12" fill="#065F46">입력</text>
   <line x1="532" y1="472" x2="1412" y2="472" stroke="#F3F4F6"/>
 
   <!-- Section: 역할 정보 -->
@@ -111,8 +111,8 @@
   <line x1="532" y1="518" x2="1412" y2="518" stroke="#E5E7EB"/>
 
   <text x="532" y="550" font-family="Arial" font-size="12" fill="#9CA3AF">현재 역할</text>
-  <rect x="720" y="538" width="48" height="22" rx="11" fill="#EEF4FD"/>
-  <text x="744" y="553" text-anchor="middle" font-family="Arial" font-size="11" fill="#2E5FA8">보호자</text>
+  <rect x="720" y="538" width="48" height="22" rx="11" fill="#E1F5EE"/>
+  <text x="744" y="553" text-anchor="middle" font-family="Arial" font-size="11" fill="#065F46">보호자</text>
   <text x="1400" y="550" text-anchor="end" font-family="Arial" font-size="12" fill="#6B7280">역할 변경 불가</text>
   <line x1="532" y1="564" x2="1412" y2="564" stroke="#F3F4F6"/>
 
@@ -125,16 +125,16 @@
   <line x1="532" y1="658" x2="1412" y2="658" stroke="#E5E7EB"/>
   <text x="532" y="686" font-family="Arial" font-size="12" fill="#9CA3AF">비밀번호</text>
   <text x="720" y="686" font-family="Arial" font-size="13" fill="#374151">마지막 변경: 3개월 전</text>
-  <text x="1400" y="686" text-anchor="end" font-family="Arial" font-size="12" fill="#3B7D8E">변경</text>
+  <text x="1400" y="686" text-anchor="end" font-family="Arial" font-size="12" fill="#065F46">변경</text>
   <line x1="532" y1="700" x2="1412" y2="700" stroke="#F3F4F6"/>
   <text x="532" y="728" font-family="Arial" font-size="12" fill="#9CA3AF">2단계 인증</text>
   <text x="720" y="728" font-family="Arial" font-size="13" fill="#374151">SMS 인증 사용 중</text>
   <!-- Toggle ON -->
-  <rect x="1340" y="716" width="52" height="28" rx="14" fill="#3B7D8E"/>
+  <rect x="1340" y="716" width="52" height="28" rx="14" fill="#065F46"/>
   <circle cx="1380" cy="730" r="12" fill="white"/>
   <line x1="532" y1="742" x2="1412" y2="742" stroke="#F3F4F6"/>
 
   <!-- Save button -->
-  <rect x="1196" y="800" width="216" height="48" rx="8" fill="#3B7D8E"/>
+  <rect x="1196" y="800" width="216" height="48" rx="8" fill="#065F46"/>
   <text x="1304" y="829" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="white">변경사항 저장</text>
 </svg>

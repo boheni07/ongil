@@ -1,4 +1,4 @@
-# 사용자별 워크플로우 — OnDol 플랫폼
+﻿# 사용자별 워크플로우 — 온길 플랫폼
 
 > Mermaid flowchart 형식 | VS Code Mermaid 확장 또는 https://mermaid.live 에서 렌더링
 

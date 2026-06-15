@@ -1,4 +1,4 @@
-# API 엔드포인트 인덱스 — OnDol 플랫폼
+﻿# API 엔드포인트 인덱스 — 온길 플랫폼
 
 > 버전: v1.1 | 작성일: 2026-06-14 | 개정: 2026-06-14 (동의·고유식별정보 그룹 추가, §13 공통규약 docs/18 확정)
 
@@ -99,15 +99,15 @@ WBS(`docs/08-wbs-v1.1.md`)의 각 작업 산출물 열에 흩어져 있는 API �
 
 ## 5.5. 동의 (Consents) — Phase 2~3
 
-> PIPA §22~24 동의 체계(`docs/05 §1-3` 동의 수집 흐름·`docs/02 §2.15` consents 테이블)를 엔드포인트로 노출한다. 필수/선택·민감정보·고유식별정보를 **유형별 분리 레코드**로 수집하며(일괄동의 금지, PIPA §22⑤), 철회는 행 삭제가 아니라 `granted=false` 신규 행 + 원 행 `revoked_at` 기록(`docs/02 §2.15`). 동의 주체 판정(성인 본인 F1 / 14세 미만·피후견 대리동의 F2 / 14세 이상 미성년 F3)은 서버에서 수행한다. 본 그룹은 WBS에 독립 작업패키지가 없어 회원가입(2.x)·당사자 등록(3.2.x) 작업에 부속되며, WBS ID는 **(파생)** 으로 표기한다 🟡 TBD(WBS 반영 대상).
+> PIPA §22~24 동의 체계(`docs/05 §1-3` 동의 수집 흐름·`docs/02 §2.15` consents 테이블)를 엔드포인트로 노출한다. 필수/선택·민감정보·고유식별정보를 **유형별 분리 레코드**로 수집하며(일괄동의 금지, PIPA §22⑤), 철회는 행 삭제가 아니라 `granted=false` 신규 행 + 원 행 `revoked_at` 기록(`docs/02 §2.15`). 동의 주체 판정(성인 본인 F1 / 14세 미만·피후견 대리동의 F2 / 14세 이상 미성년 F3)은 서버에서 수행한다. WBS v1.1에서 독립 작업패키지로 확정. **2.12** = 동의 수집 API(`POST /consents`·`POST /consents/revoke`·`GET /consents/required`), **2.13** = 동의 주체 판정 API(성인/미성년/대리 분기). 당사자 등록 동의 조회는 3.2.1에 부속(파생).
 
 | METHOD path | 설명 | 인증/권한 | WBS ID |
 |---|---|---|---|
-| POST /consents | 동의 수집(유형별 분리 레코드 일괄 INSERT, 필수/선택 분리 검증) | 인증 또는 공개(가입 토큰) | (파생) 2.x·3.2.1 |
-| GET /consents | 본인/당사자 동의 현황 조회(유형별 최신 상태) | 인증·본인/(권한) 보호자 | (파생) |
+| POST /consents | 동의 수집(유형별 분리 레코드 일괄 INSERT, 필수/선택 분리 검증) | 인증 또는 공개(가입 토큰) | 2.12 |
+| GET /consents | 본인/당사자 동의 현황 조회(유형별 최신 상태) | 인증·본인/(권한) 보호자 | (파생) 3.2.1 |
 | GET /persons/:id/consents | 당사자별 동의 현황 조회(대리동의 포함) | 인증·(권한) 보호자 | (파생) 3.2.1 |
-| POST /consents/revoke | 동의 철회(granted=false 신규 행 + revoked_at 기록) | 인증·본인/(권한) 보호자 | (파생) |
-| GET /consents/required | 현 정책 버전 기준 미충족 필수 동의 조회(재동의 판별) | 인증 | (파생) |
+| POST /consents/revoke | 동의 철회(granted=false 신규 행 + revoked_at 기록) | 인증·본인/(권한) 보호자 | 2.12 |
+| GET /consents/required | 현 정책 버전 기준 미충족 필수 동의 조회(재동의 판별) | 인증 | 2.12 |
 
 > 성년 전환 재동의(`docs/05 §10`·`docs/02 §2.15`)는 `POST /consents`를 `subject_user_id`=당사자 계정·`on_behalf=false`로 재호출해 처리한다(기존 대리동의 레코드는 이력 보존). `policy_version` 변경 고지 시 재동의 대상 판별은 `GET /consents/required`로 수행한다(`docs/16 §7`). 대리동의 자격 증빙 절차는 미설계 🟡 TBD(`docs/16 TBD #8`).
 
@@ -115,12 +115,12 @@ WBS(`docs/08-wbs-v1.1.md`)의 각 작업 산출물 열에 흩어져 있는 API �
 
 ## 5.6. 고유식별정보 (Secure Identifiers) — Phase 5(저장)·권한자 한정(복호화)
 
-> 고유식별정보(장애등록번호 WEL-001·증명서 문서번호 LEG-001)는 `records.content`에 평문 저장하지 않고 `secure_identifiers`(`docs/02 §2.14`, PIPA §24)에 **암호화 분리 저장**한다. **저장은 기록 생성 흐름(`POST /records`)에 통합**되어 별도 공개 엔드포인트를 두지 않으며(content에는 `secure_identifier_id` 참조·`value_masked`만 잔류), 화면·목록 출력은 항상 마스킹 값을 사용한다. **원문 복호화 조회는 권한자 한정 별도 경로**로만 허용하며 복호화 정책은 `docs/13 §3.5`(RLS·service_role/Edge Function)에서 통제한다. 본 그룹도 WBS 독립 작업패키지가 없어 WBS ID는 **(파생)** 으로 표기한다 🟡 TBD.
+> 고유식별정보(장애등록번호 WEL-001·증명서 문서번호 LEG-001)는 `records.content`에 평문 저장하지 않고 `secure_identifiers`(`docs/02 §2.14`, PIPA §24)에 **암호화 분리 저장**한다. **저장은 기록 생성 흐름(`POST /records`)에 통합**되어 별도 공개 엔드포인트를 두지 않으며(content에는 `secure_identifier_id` 참조·`value_masked`만 잔류), 화면·목록 출력은 항상 마스킹 값을 사용한다. **원문 복호화 조회는 권한자 한정 별도 경로**로만 허용하며 복호화 정책은 `docs/13 §3.5`(RLS·service_role/Edge Function)에서 통제한다. WBS v1.1에서 독립 작업패키지로 확정. **5.G.1** = 고유식별정보 암호화 서비스(저장·복호화·서비스 레이어). 테이블 마이그레이션은 **1.1.14** (secure_identifiers·consents 테이블·deleted_at·부분인덱스).
 
 | METHOD path | 설명 | 인증/권한 | WBS ID |
 |---|---|---|---|
-| GET /secure-identifiers/:id | 고유식별정보 마스킹 값 조회(value_masked만) | RLS·(권한) 보호자/권한자 | (파생) 5.0.1 |
-| POST /secure-identifiers/:id/reveal | 원문 복호화 조회(권한 재검증·접근 로그 필수, `unique_identifier` 동의 확인) | 인증·(권한) 권한자 한정 | (파생) |
+| GET /secure-identifiers/:id | 고유식별정보 마스킹 값 조회(value_masked만) | RLS·(권한) 보호자/권한자 | 5.G.1 |
+| POST /secure-identifiers/:id/reveal | 원문 복호화 조회(권한 재검증·접근 로그 필수, `unique_identifier` 동의 확인) | 인증·(권한) 권한자 한정 | 5.G.1 |
 
 > 저장(생성·수정)은 `POST /records`·`PATCH /records/:id`(5.0.1·5.0.5) 처리 중 `unique_identifier` 동의(`docs/05 §1-3`) 확인 후 서버가 `secure_identifiers` 행을 암호화 INSERT하고 content에 참조 ID·마스킹 값을 기록한다(독립 INSERT 엔드포인트 없음). `POST /secure-identifiers/:id/reveal`은 복호화 시마다 `access_logs`를 남기며 에러 응답은 `docs/18` 에러 규약을 따른다. 암호화 도구(Vault vs pgcrypto)·키 관리는 `docs/02 §2.14`·`docs/16 §3.2` 기준 🟡 TBD.
 

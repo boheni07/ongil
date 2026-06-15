@@ -1,4 +1,4 @@
-<svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg">
+﻿<svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg">
   <!-- G-21 · ST-02 Domain Records (Medical) · Web 1440×900 -->
   <text x="8" y="14" font-family="Arial" font-size="10" fill="#9CA3AF">G-21 · ST-02 Domain Records (Medical) · Web 1440×900</text>
   <rect width="1440" height="900" fill="#F9FAFB"/>
@@ -6,12 +6,12 @@
   <!-- Sidebar -->
   <rect width="240" height="900" fill="#F5F5F5"/>
   <rect width="240" height="64" fill="#FFFFFF"/><line x1="0" y1="64" x2="240" y2="64" stroke="#E5E7EB"/>
-  <text x="24" y="42" font-family="Arial" font-size="18" font-weight="bold" fill="#3B7D8E">온돌</text>
+  <text x="24" y="42" font-family="Arial" font-size="18" font-weight="bold" fill="#065F46">온길</text>
   <circle cx="32" cy="86" r="7" fill="#D1D5DB"/><text x="52" y="91" font-family="Arial" font-size="13" fill="#374151">홈</text>
   <circle cx="32" cy="130" r="7" fill="#D1D5DB"/><text x="52" y="135" font-family="Arial" font-size="13" fill="#374151">타임라인</text>
   <!-- Records active -->
-  <rect y="152" width="240" height="44" fill="#EEF4FD"/><rect y="152" width="3" height="44" fill="#3B7D8E"/>
-  <circle cx="32" cy="174" r="7" fill="#4377C0"/><text x="52" y="179" font-family="Arial" font-size="13" font-weight="bold" fill="#2E5FA8">기록 관리</text>
+  <rect y="152" width="240" height="44" fill="#E1F5EE"/><rect y="152" width="3" height="44" fill="#065F46"/>
+  <circle cx="32" cy="174" r="7" fill="#0F6E56"/><text x="52" y="179" font-family="Arial" font-size="13" font-weight="bold" fill="#065F46">기록 관리</text>
   <!-- Sub menu -->
   <text x="68" y="220" font-family="Arial" font-size="12" fill="#6B7280">전체 기록</text>
   <rect x="44" y="232" width="180" height="32" fill="#FEF0F0"/>
@@ -60,7 +60,7 @@
   <rect x="796" y="252" width="120" height="32" rx="6" fill="#FFFFFF" stroke="#D1D5DB"/>
   <text x="856" y="272" text-anchor="middle" font-family="Arial" font-size="12" fill="#374151">중요도 ▾</text>
   <text x="1218" y="272" font-family="Arial" font-size="12" fill="#374151">최신순 ▾</text>
-  <rect x="1290" y="248" width="106" height="40" rx="8" fill="#3B7D8E"/>
+  <rect x="1290" y="248" width="106" height="40" rx="8" fill="#065F46"/>
   <text x="1343" y="273" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="white">+ 새 기록</text>
 
   <!-- Record cards (list) -->
@@ -74,7 +74,7 @@
     <text x="383" y="342" text-anchor="middle" font-family="Arial" font-size="11" fill="#E8724A">중요</text>
     <text x="288" y="370" font-family="Arial" font-size="14" font-weight="bold" fill="#111827">정기 진료 — 소아청소년과 (자폐 스펙트럼 추적)</text>
     <text x="288" y="388" font-family="Arial" font-size="12" fill="#6B7280">김의사 (서울아동발달센터) · 2026.06.12 14:30 · 첨부 2</text>
-    <text x="1392" y="370" text-anchor="end" font-family="Arial" font-size="12" fill="#3B7D8E">상세 →</text>
+    <text x="1392" y="370" text-anchor="end" font-family="Arial" font-size="12" fill="#065F46">상세 →</text>
 
     <!-- Item 2 -->
     <rect x="272" y="412" width="1136" height="88" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
@@ -83,7 +83,7 @@
     <text x="319" y="442" text-anchor="middle" font-family="Arial" font-size="11" fill="#BF3030">처방</text>
     <text x="288" y="470" font-family="Arial" font-size="14" font-weight="bold" fill="#111827">리스페달 처방 갱신 (1mg, 30일)</text>
     <text x="288" y="488" font-family="Arial" font-size="12" fill="#6B7280">김의사 · 2026.06.12 · 자동 만료 2026.07.12</text>
-    <text x="1392" y="470" text-anchor="end" font-family="Arial" font-size="12" fill="#3B7D8E">상세 →</text>
+    <text x="1392" y="470" text-anchor="end" font-family="Arial" font-size="12" fill="#065F46">상세 →</text>
 
     <!-- Item 3 -->
     <rect x="272" y="512" width="1136" height="88" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
@@ -92,7 +92,7 @@
     <text x="319" y="542" text-anchor="middle" font-family="Arial" font-size="11" fill="#BF3030">치료</text>
     <text x="288" y="570" font-family="Arial" font-size="14" font-weight="bold" fill="#111827">언어치료 회기 — 발음 명료도 훈련</text>
     <text x="288" y="588" font-family="Arial" font-size="12" fill="#6B7280">한치료사 · 2026.06.10 16:00 · 치료계획 MED-005-21 연결</text>
-    <text x="1392" y="570" text-anchor="end" font-family="Arial" font-size="12" fill="#3B7D8E">상세 →</text>
+    <text x="1392" y="570" text-anchor="end" font-family="Arial" font-size="12" fill="#065F46">상세 →</text>
 
     <!-- Item 4 -->
     <rect x="272" y="612" width="1136" height="88" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
@@ -101,7 +101,7 @@
     <text x="319" y="642" text-anchor="middle" font-family="Arial" font-size="11" fill="#BF3030">검사</text>
     <text x="288" y="670" font-family="Arial" font-size="14" font-weight="bold" fill="#111827">발달 검사 (K-Vineland-II)</text>
     <text x="288" y="688" font-family="Arial" font-size="12" fill="#6B7280">박교수 · 2026.05.20 · 첨부 PDF 1</text>
-    <text x="1392" y="670" text-anchor="end" font-family="Arial" font-size="12" fill="#3B7D8E">상세 →</text>
+    <text x="1392" y="670" text-anchor="end" font-family="Arial" font-size="12" fill="#065F46">상세 →</text>
 
     <!-- Item 5 -->
     <rect x="272" y="712" width="1136" height="88" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
@@ -110,7 +110,7 @@
     <text x="319" y="742" text-anchor="middle" font-family="Arial" font-size="11" fill="#BF3030">진단</text>
     <text x="288" y="770" font-family="Arial" font-size="14" font-weight="bold" fill="#111827">자폐성 장애 진단 (재평가)</text>
     <text x="288" y="788" font-family="Arial" font-size="12" fill="#6B7280">박교수 · 2026.04.15 · 보호자 확인 완료</text>
-    <text x="1392" y="770" text-anchor="end" font-family="Arial" font-size="12" fill="#3B7D8E">상세 →</text>
+    <text x="1392" y="770" text-anchor="end" font-family="Arial" font-size="12" fill="#065F46">상세 →</text>
   </g>
 
   <!-- Pagination -->
@@ -118,7 +118,7 @@
   <g>
     <rect x="1240" y="828" width="40" height="36" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
     <text x="1260" y="852" text-anchor="middle" font-family="Arial" font-size="13" fill="#374151">‹</text>
-    <rect x="1284" y="828" width="32" height="36" rx="8" fill="#3B7D8E"/>
+    <rect x="1284" y="828" width="32" height="36" rx="8" fill="#065F46"/>
     <text x="1300" y="852" text-anchor="middle" font-family="Arial" font-size="13" fill="white">1</text>
     <rect x="1320" y="828" width="32" height="36" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
     <text x="1336" y="852" text-anchor="middle" font-family="Arial" font-size="13" fill="#374151">2</text>

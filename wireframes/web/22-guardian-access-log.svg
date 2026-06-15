@@ -1,4 +1,4 @@
-<svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg">
+﻿<svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg">
   <!-- G-40 · ST-07 Access Log Matrix · Web 1440×900 -->
   <text x="8" y="14" font-family="Arial" font-size="10" fill="#9CA3AF">G-40 · ST-07 Access Log · Web 1440×900</text>
   <rect width="1440" height="900" fill="#F9FAFB"/>
@@ -6,19 +6,19 @@
   <!-- Sidebar -->
   <rect width="240" height="900" fill="#F5F5F5"/>
   <rect width="240" height="64" fill="#FFFFFF"/><line x1="0" y1="64" x2="240" y2="64" stroke="#E5E7EB"/>
-  <text x="24" y="42" font-family="Arial" font-size="18" font-weight="bold" fill="#3B7D8E">온돌</text>
+  <text x="24" y="42" font-family="Arial" font-size="18" font-weight="bold" fill="#065F46">온길</text>
   <circle cx="32" cy="86" r="7" fill="#D1D5DB"/><text x="52" y="91" font-family="Arial" font-size="13" fill="#374151">홈</text>
   <circle cx="32" cy="130" r="7" fill="#D1D5DB"/><text x="52" y="135" font-family="Arial" font-size="13" fill="#374151">타임라인</text>
   <circle cx="32" cy="174" r="7" fill="#D1D5DB"/><text x="52" y="179" font-family="Arial" font-size="13" fill="#374151">기록 관리</text>
   <circle cx="32" cy="218" r="7" fill="#D1D5DB"/><text x="52" y="223" font-family="Arial" font-size="13" fill="#374151">권한 관리</text>
-  <rect y="240" width="240" height="44" fill="#EEF4FD"/><rect y="240" width="3" height="44" fill="#3B7D8E"/>
-  <circle cx="32" cy="262" r="7" fill="#4377C0"/><text x="52" y="267" font-family="Arial" font-size="13" font-weight="bold" fill="#2E5FA8">접근 로그</text>
+  <rect y="240" width="240" height="44" fill="#E1F5EE"/><rect y="240" width="3" height="44" fill="#065F46"/>
+  <circle cx="32" cy="262" r="7" fill="#0F6E56"/><text x="52" y="267" font-family="Arial" font-size="13" font-weight="bold" fill="#065F46">접근 로그</text>
   <circle cx="32" cy="306" r="7" fill="#D1D5DB"/><text x="52" y="311" font-family="Arial" font-size="13" fill="#374151">알림</text>
 
   <!-- Header -->
   <rect x="240" width="1200" height="64" fill="#FFFFFF"/><line x1="240" y1="64" x2="1440" y2="64" stroke="#E5E7EB"/>
   <text x="272" y="40" font-family="Arial" font-size="13" fill="#6B7280">접근 로그 / <tspan fill="#111827" font-weight="bold">이온돌</tspan></text>
-  <text x="1408" y="40" text-anchor="end" font-family="Arial" font-size="13" fill="#3B7D8E">⬇ CSV 내보내기</text>
+  <text x="1408" y="40" text-anchor="end" font-family="Arial" font-size="13" fill="#065F46">⬇ CSV 내보내기</text>
 
   <!-- Summary cards -->
   <rect x="272" y="96" width="272" height="80" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
@@ -82,18 +82,18 @@
     <text x="448" y="392" font-family="Arial" font-size="12" fill="#111827">박활동지원사</text>
     <rect x="640" y="380" width="48" height="20" rx="10" fill="#FFF5E6"/>
     <text x="664" y="394" text-anchor="middle" font-family="Arial" font-size="10" fill="#B56F10">일상</text>
-    <rect x="744" y="380" width="56" height="20" rx="10" fill="#EEF4FD"/>
-    <text x="772" y="394" text-anchor="middle" font-family="Arial" font-size="10" fill="#2E5FA8">열람</text>
+    <rect x="744" y="380" width="56" height="20" rx="10" fill="#E1F5EE"/>
+    <text x="772" y="394" text-anchor="middle" font-family="Arial" font-size="10" fill="#065F46">열람</text>
     <text x="864" y="392" font-family="Arial" font-size="12" fill="#111827">2026-06-11 일지</text>
     <text x="1280" y="392" font-family="Arial" font-size="11" fill="#6B7280">모바일 · iOS · 서울</text>
     <line x1="296" y1="408" x2="1392" y2="408" stroke="#F3F4F6"/>
 
     <text x="296" y="438" font-family="Arial" font-size="12" fill="#111827">06-12 08:12</text>
     <text x="448" y="438" font-family="Arial" font-size="12" fill="#111827">이특수교사</text>
-    <rect x="640" y="426" width="48" height="20" rx="10" fill="#EEF4FD"/>
-    <text x="664" y="440" text-anchor="middle" font-family="Arial" font-size="10" fill="#2E5FA8">교육</text>
-    <rect x="744" y="426" width="56" height="20" rx="10" fill="#EEF4FD"/>
-    <text x="772" y="440" text-anchor="middle" font-family="Arial" font-size="10" fill="#2E5FA8">열람</text>
+    <rect x="640" y="426" width="48" height="20" rx="10" fill="#E1F5EE"/>
+    <text x="664" y="440" text-anchor="middle" font-family="Arial" font-size="10" fill="#065F46">교육</text>
+    <rect x="744" y="426" width="56" height="20" rx="10" fill="#E1F5EE"/>
+    <text x="772" y="440" text-anchor="middle" font-family="Arial" font-size="10" fill="#065F46">열람</text>
     <text x="864" y="438" font-family="Arial" font-size="12" fill="#111827">IEP 2026-1학기</text>
     <text x="1280" y="438" font-family="Arial" font-size="11" fill="#6B7280">PC · Safari · 강남</text>
     <line x1="296" y1="454" x2="1392" y2="454" stroke="#F3F4F6"/>
@@ -151,8 +151,8 @@
 
     <text x="296" y="722" font-family="Arial" font-size="12" fill="#111827">06-09 14:32</text>
     <text x="448" y="722" font-family="Arial" font-size="12" fill="#111827">이특수교사</text>
-    <rect x="640" y="710" width="48" height="20" rx="10" fill="#EEF4FD"/>
-    <text x="664" y="724" text-anchor="middle" font-family="Arial" font-size="10" fill="#2E5FA8">교육</text>
+    <rect x="640" y="710" width="48" height="20" rx="10" fill="#E1F5EE"/>
+    <text x="664" y="724" text-anchor="middle" font-family="Arial" font-size="10" fill="#065F46">교육</text>
     <rect x="744" y="710" width="56" height="20" rx="10" fill="#EDFAF3"/>
     <text x="772" y="724" text-anchor="middle" font-family="Arial" font-size="10" fill="#276B4C">작성</text>
     <text x="864" y="722" font-family="Arial" font-size="12" fill="#111827">관찰 기록 — 6월 둘째주</text>
@@ -163,8 +163,8 @@
     <text x="448" y="768" font-family="Arial" font-size="12" fill="#111827">이특수교사</text>
     <rect x="640" y="756" width="48" height="20" rx="10" fill="#EDFAF3"/>
     <text x="664" y="770" text-anchor="middle" font-family="Arial" font-size="10" fill="#276B4C">복지</text>
-    <rect x="744" y="756" width="56" height="20" rx="10" fill="#EEF4FD"/>
-    <text x="772" y="770" text-anchor="middle" font-family="Arial" font-size="10" fill="#2E5FA8">열람</text>
+    <rect x="744" y="756" width="56" height="20" rx="10" fill="#E1F5EE"/>
+    <text x="772" y="770" text-anchor="middle" font-family="Arial" font-size="10" fill="#065F46">열람</text>
     <text x="864" y="768" font-family="Arial" font-size="12" fill="#111827">ISP — 교육-복지 연계 검토</text>
     <text x="1280" y="768" font-family="Arial" font-size="11" fill="#6B7280">PC · Chrome · 학교</text>
     <line x1="296" y1="784" x2="1392" y2="784" stroke="#F3F4F6"/>
@@ -173,8 +173,8 @@
     <text x="448" y="814" font-family="Arial" font-size="12" fill="#111827">김보호자 (본인)</text>
     <rect x="640" y="802" width="48" height="20" rx="10" fill="#F4EFFB"/>
     <text x="664" y="816" text-anchor="middle" font-family="Arial" font-size="10" fill="#6A43A8">전환</text>
-    <rect x="744" y="802" width="56" height="20" rx="10" fill="#EEF4FD"/>
-    <text x="772" y="816" text-anchor="middle" font-family="Arial" font-size="10" fill="#2E5FA8">열람</text>
+    <rect x="744" y="802" width="56" height="20" rx="10" fill="#E1F5EE"/>
+    <text x="772" y="816" text-anchor="middle" font-family="Arial" font-size="10" fill="#065F46">열람</text>
     <text x="864" y="814" font-family="Arial" font-size="12" fill="#111827">전환계획 2026 — 직업재활시설</text>
     <text x="1280" y="814" font-family="Arial" font-size="11" fill="#6B7280">PC · Safari · 집</text>
   </g>

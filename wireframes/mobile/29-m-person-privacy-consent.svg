@@ -1,4 +1,4 @@
-<svg viewBox="0 0 390 844" xmlns="http://www.w3.org/2000/svg">
+﻿<svg viewBox="0 0 390 844" xmlns="http://www.w3.org/2000/svg">
   <!-- P-23 · ST-11 Accessible · Person Consent &amp; Rights · Mobile 390×844 (대형 UI·쉬운 언어) -->
   <text x="8" y="12" font-family="Arial" font-size="9" fill="#9CA3AF">P-23 · ST-11 Accessible · Person Consent · Mobile 390×844 (대형 UI)</text>
   <rect width="390" height="844" fill="#FFFFFF"/>
@@ -23,7 +23,7 @@
   <!-- Card 1: 서비스 약관 (동의함 ●) -->
   <rect x="16" y="212" width="358" height="96" rx="20" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
   <text x="32" y="248" font-family="Arial" font-size="20" font-weight="bold" fill="#000000">서비스 약관</text>
-  <text x="32" y="276" font-family="Arial" font-size="15" fill="#374151">온돌을 쓰려면 꼭 필요해요</text>
+  <text x="32" y="276" font-family="Arial" font-size="15" fill="#374151">온길을 쓰려면 꼭 필요해요</text>
   <rect x="32" y="288" width="142" height="44" rx="22" fill="#E7F6EF" stroke="#22A06B" stroke-width="2"/>
   <circle cx="60" cy="288" r="0" fill="none"/>
   <circle cx="58" cy="310" r="10" fill="#22A06B"/>
@@ -52,10 +52,10 @@
   <text x="272" y="600" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#BF3030">안 함으로 바꾸기</text>
 
   <!-- Card 4: 내 정보 가져오기 (큰 버튼) -->
-  <rect x="16" y="636" width="358" height="116" rx="20" fill="#EEF4FD" stroke="#A8C4E4" stroke-width="2"/>
+  <rect x="16" y="636" width="358" height="116" rx="20" fill="#E1F5EE" stroke="#9FE1CB" stroke-width="2"/>
   <text x="32" y="672" font-family="Arial" font-size="20" font-weight="bold" fill="#000000">내 정보 가져오기</text>
   <text x="32" y="700" font-family="Arial" font-size="15" fill="#374151">내 기록을 파일로 받아요</text>
-  <rect x="32" y="712" width="326" height="56" rx="14" fill="#3B7D8E"/>
+  <rect x="32" y="712" width="326" height="56" rx="14" fill="#065F46"/>
   <text x="195" y="746" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold" fill="white">파일로 받기</text>
 
   <!-- Bottom safe area -->

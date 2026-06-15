@@ -1,4 +1,4 @@
-# WBS (Work Breakdown Structure) — OnDol 플랫폼
+﻿# WBS (Work Breakdown Structure) — 온길 플랫폼
 
 > ⚠️ DEPRECATED — docs/08-wbs-v1.1.md로 이관(2026-06-14). 정본은 v1.1, 본 파일은 보존용.
 

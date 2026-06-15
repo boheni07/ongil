@@ -1,14 +1,14 @@
-# OnDol (온돌)
+﻿# 온길 (ONGIL)
 
 > 발달장애인의 **생애주기 전체**를 기록하고, 보호자·전문가 간 **민감 정보 접근 권한**을 안전하게 관리하는 B2C 웹/앱 플랫폼.
 
-**온돌**은 바닥에서 올라오는 따뜻함·집·안심감을 상징한다. 의료·복지 서비스의 신뢰감과 일상의 따뜻함을 함께 전한다.
+**온길**은 세 겹의 의미를 이름 두 글자에 담았다. 온(溫, 따뜻함)의 온기, 온(全, 전체)의 온전함, 그리고 길(道)의 여정. 매일의 기록 한 방울이 모여 삶의 길이 되고, 그 길은 따뜻하고 온전하게 이어진다. _내 삶의 모든 길이 여기 있습니다._
 
 ---
 
 ## 무엇을 해결하나
 
-발달장애인의 진단·교육·복지·치료 기록은 병원·학교·복지관·치료실에 흩어져 있고, 담당자가 바뀔 때마다 맥락이 끊긴다. OnDol은 **당사자 1명을 중심으로** 평생의 기록을 한곳에 모으고, 보호자가 **누가 어떤 분야를 얼마 동안 볼 수 있는지**를 직접 통제한다.
+발달장애인의 진단·교육·복지·치료 기록은 병원·학교·복지관·치료실에 흩어져 있고, 담당자가 바뀔 때마다 맥락이 끊긴다. 온길은 **당사자 1명을 중심으로** 평생의 기록을 한곳에 모으고, 보호자가 **누가 어떤 분야를 얼마 동안 볼 수 있는지**를 직접 통제한다.
 
 ## 핵심 개념
 
@@ -47,7 +47,8 @@
 | [docs/04-workflows-user.md](docs/04-workflows-user.md) | 역할별 워크플로우 |
 | [docs/05-workflows-feature.md](docs/05-workflows-feature.md) | 기능별 워크플로우 |
 | [docs/06-information-architecture.md](docs/06-information-architecture.md) | IA(정보구조도), 사이트맵, 주요 플로우 |
-| [docs/07-design-system.md](docs/07-design-system.md) | 컬러·타이포·컴포넌트·접근성 |
+| [docs/BI/ONGIL_Brand_Guide.html](docs/BI/ONGIL_Brand_Guide.html) | 브랜드 아이덴티티 가이드 — 컬러 SSOT (BI v1.0) |
+| [docs/07-design-system.md](docs/07-design-system.md) | 컬러·타이포·컴포넌트·접근성 (BI 가이드 반영) |
 | [docs/08-wbs-v1.1.md](docs/08-wbs-v1.1.md) | 작업 분해 구조 (담당자·공수·일정) — **정본(SSOT)**. `docs/08-wbs.md`는 v1.0 deprecated |
 | [docs/09-wbs-github.md](docs/09-wbs-github.md) | GitHub Issues/Milestones/Projects 등록 가이드 (v1.0 기준 — 재생성 예정) |
 | [docs/10-tech-stack.md](docs/10-tech-stack.md) | 기술 스택 결정 |
@@ -75,7 +76,7 @@
 ## 프로젝트 구조 (계획)
 
 ```
-ondol/
+온길/
 ├── apps/
 │   ├── web/         # Next.js (App Router) — 예정
 │   └── mobile/      # React Native (Expo) — 예정
@@ -103,7 +104,7 @@ WBS 기준 20개 Phase(셋업 → DB/RLS → 인증 → 권한 → 기록 → �
 
 ## 개발 하네스
 
-이 저장소는 `.claude/`에 에이전트 팀 기반 개발 하네스를 둔다 — `pm-planner`(기획·WBS), `analyst`(요구사항), `architect-developer`(설계·구현), `qa-reviewer`(검증), `documenter`(문서). 오케스트레이터 스킬 `ondol-dev`가 이들을 조율한다. 트리거 규칙·변경 이력은 [CLAUDE.md](CLAUDE.md) 참조.
+이 저장소는 `.claude/`에 에이전트 팀 기반 개발 하네스를 둔다 — `pm-planner`(기획·WBS), `analyst`(요구사항), `architect-developer`(설계·구현), `qa-reviewer`(검증), `documenter`(문서). 오케스트레이터 스킬 `온길-dev`가 이들을 조율한다. 트리거 규칙·변경 이력은 [CLAUDE.md](CLAUDE.md) 참조.
 
 ---
 

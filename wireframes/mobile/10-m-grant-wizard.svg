@@ -1,4 +1,4 @@
-<svg viewBox="0 0 390 844" xmlns="http://www.w3.org/2000/svg">
+﻿<svg viewBox="0 0 390 844" xmlns="http://www.w3.org/2000/svg">
   <!-- G-32 · ST-05 Grant Permission Wizard · Mobile 390×844 -->
   <text x="8" y="12" font-family="Arial" font-size="9" fill="#9CA3AF">G-32 · ST-05 Grant Permission (Step 3/4) · Mobile 390×844</text>
   <rect width="390" height="844" fill="#F9FAFB"/>
@@ -11,12 +11,12 @@
   <!-- Nav bar -->
   <rect y="44" width="390" height="56" fill="#FFFFFF"/>
   <line y1="100" x1="0" y2="100" x2="390" stroke="#E5E7EB"/>
-  <text x="20" y="78" font-family="Arial" font-size="14" fill="#3B7D8E">✕ 취소</text>
+  <text x="20" y="78" font-family="Arial" font-size="14" fill="#065F46">✕ 취소</text>
   <text x="195" y="80" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#111827">권한 부여</text>
 
   <!-- Step bar -->
   <rect x="20" y="116" width="350" height="8" rx="4" fill="#E5E7EB"/>
-  <rect x="20" y="116" width="263" height="8" rx="4" fill="#3B7D8E"/>
+  <rect x="20" y="116" width="263" height="8" rx="4" fill="#065F46"/>
   <text x="20" y="142" font-family="Arial" font-size="11" fill="#6B7280">STEP 3 / 4 · 수준 · 기간</text>
 
   <!-- Target info -->
@@ -35,10 +35,10 @@
   <text x="60" y="298" font-family="Arial" font-size="11" fill="#6B7280">기록을 읽을 수만 있음</text>
   <text x="60" y="314" font-family="Arial" font-size="10" fill="#9CA3AF">예: 진료 기록 보기, 첨부파일 다운</text>
 
-  <rect x="16" y="340" width="358" height="76" rx="12" fill="#EEF4FD" stroke="#3B7D8E" stroke-width="2"/>
-  <rect x="32" y="356" width="20" height="20" rx="10" fill="#3B7D8E"/>
+  <rect x="16" y="340" width="358" height="76" rx="12" fill="#E1F5EE" stroke="#065F46" stroke-width="2"/>
+  <rect x="32" y="356" width="20" height="20" rx="10" fill="#065F46"/>
   <text x="42" y="370" text-anchor="middle" font-family="Arial" font-size="11" fill="white">●</text>
-  <text x="60" y="368" font-family="Arial" font-size="13" font-weight="bold" fill="#2E5FA8">작성 ✓ (추천)</text>
+  <text x="60" y="368" font-family="Arial" font-size="13" font-weight="bold" fill="#065F46">작성 ✓ (추천)</text>
   <text x="60" y="386" font-family="Arial" font-size="11" fill="#6B7280">새 기록 추가 가능, 본인 작성만 수정</text>
   <text x="60" y="402" font-family="Arial" font-size="10" fill="#9CA3AF">예: 치료 회기 일지 작성</text>
 
@@ -71,7 +71,7 @@
   <line y1="744" x1="0" y2="744" x2="390" stroke="#E5E7EB"/>
   <rect x="20" y="754" width="100" height="40" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
   <text x="70" y="778" text-anchor="middle" font-family="Arial" font-size="12" fill="#374151">← 이전</text>
-  <rect x="132" y="754" width="238" height="40" rx="8" fill="#3B7D8E"/>
+  <rect x="132" y="754" width="238" height="40" rx="8" fill="#065F46"/>
   <text x="251" y="778" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="white">다음 → 미리보기</text>
 
   <!-- Bottom safe -->

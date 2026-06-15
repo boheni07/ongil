@@ -1,4 +1,4 @@
-# ERD — OnDol 플랫폼
+﻿# ERD — 온길 플랫폼
 
 > 도구: Mermaid erDiagram | 버전: v1.1 (docs/02 v1.1 기준)
 >

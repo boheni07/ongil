@@ -1,4 +1,4 @@
-# DB 마이그레이션 순서 — OnDol 플랫폼
+﻿# DB 마이그레이션 순서 — 온길 플랫폼
 
 > 버전: v1.1 | 작성일: 2026-06-14 (개정: 2026-06-14)
 >
@@ -27,11 +27,11 @@ FK 의존성 기반 위상 정렬 생성 순서를 정의해 마이그레이션 
 - **대상 테이블:** 15개 (`persons`, `users`, `guardian_persons`, `person_accounts`, `permissions`, `permission_logs`, `records`, `self_expressions`, `record_files`, `access_logs`, `life_milestones`, `handovers`, `notifications`, `consents`, `secure_identifiers`)
 - **DB:** PostgreSQL (Supabase) | 기본 타임존 KST(UTC+9)
 - **정렬 기준:** `docs/02-data-specification.md §2`에 명시된 **실제 FK만** 사용해 위상 정렬한다.
-- **루트 테이블:** `users`, `persons` — 외부(`auth.users`) 외에 OnDol 내부 FK 의존이 없으므로 가장 먼저 생성한다.
+- **루트 테이블:** `users`, `persons` — 외부(`auth.users`) 외에 온길 내부 FK 의존이 없으므로 가장 먼저 생성한다.
 - **불변(INSERT-only) 테이블:** `access_logs`, `permission_logs` — RLS에서 UPDATE/DELETE를 차단한다(롤백 시 주의, §8 참조).
 - **참고 문서:** `docs/02-data-specification.md`(테이블·FK·Enum·인덱스·제약), `docs/03-erd.md`(관계), `docs/08-wbs.md`(트리거 작업 ID), `docs/13-rls-policy.md`(RLS 정책), `docs/16-privacy-data-governance.md`(고유식별정보 암호화·동의 체계·파기 정책 — `secure_identifiers`·`consents` 근거).
 
-> `users.id`는 Supabase `auth.users.id`를 참조하는 외부 FK다. 본 순서표는 OnDol 애플리케이션 스키마 내부 의존성만 다루며, `auth` 스키마는 Supabase가 선행 provisioning 한 것으로 가정한다.
+> `users.id`는 Supabase `auth.users.id`를 참조하는 외부 FK다. 본 순서표는 온길 애플리케이션 스키마 내부 의존성만 다루며, `auth` 스키마는 Supabase가 선행 provisioning 한 것으로 가정한다.
 
 ---
 
@@ -183,7 +183,7 @@ CREATE TYPE consent_type AS ENUM (
 
 | 테이블 | 의존(FK 대상) | 비고 |
 |--------|--------------|------|
-| `users` | (외부) `auth.users.id` | WBS 1.1.1. PK가 곧 `auth.users` FK. OnDol 내부 의존 없음 |
+| `users` | (외부) `auth.users.id` | WBS 1.1.1. PK가 곧 `auth.users` FK. 온길 내부 의존 없음 |
 | `persons` | — | WBS 1.1.2. 모든 기록의 소유자. 내부 의존 없음 |
 
 ### Step 2 — 1차 연결 테이블 (users, persons만 참조)

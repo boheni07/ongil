@@ -1,11 +1,11 @@
-<svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg">
+﻿<svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg">
   <!-- P-21 · ST-11 Accessibility Settings · Web 1440×900 -->
   <text x="8" y="14" font-family="Arial" font-size="10" fill="#9CA3AF">P-21 · ST-11 Accessibility Settings · Web 1440×900</text>
   <rect width="1440" height="900" fill="#FFFFFF"/>
 
   <!-- Sidebar -->
   <rect width="280" height="900" fill="#FFF8F4"/>
-  <text x="32" y="52" font-family="Arial" font-size="24" font-weight="bold" fill="#E8724A">온돌</text>
+  <text x="32" y="52" font-family="Arial" font-size="24" font-weight="bold" fill="#E8724A">온길</text>
   <rect x="0" y="80" width="280" height="80" fill="#FFE8DA"/>
   <text x="32" y="120" font-family="Arial" font-size="14" fill="#E8724A">← 설정으로</text>
   <text x="32" y="146" font-family="Arial" font-size="22" font-weight="bold" fill="#E8724A">👁 화면 보기</text>

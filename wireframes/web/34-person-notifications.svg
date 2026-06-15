@@ -1,11 +1,11 @@
-<svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg">
+﻿<svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg">
   <!-- P-30 · ST-02 Person Notifications · Web 1440×900 -->
   <text x="8" y="14" font-family="Arial" font-size="10" fill="#9CA3AF">P-30 · ST-02 Person Notifications · Web 1440×900</text>
   <rect width="1440" height="900" fill="#FFFFFF"/>
 
   <!-- Sidebar -->
   <rect width="280" height="900" fill="#FFF8F4"/>
-  <text x="32" y="52" font-family="Arial" font-size="24" font-weight="bold" fill="#E8724A">온돌</text>
+  <text x="32" y="52" font-family="Arial" font-size="24" font-weight="bold" fill="#E8724A">온길</text>
   <text x="32" y="146" font-family="Arial" font-size="22" fill="#374151">🌟 오늘 기록</text>
   <text x="32" y="218" font-family="Arial" font-size="22" fill="#374151">📖 내 기록</text>
   <rect x="0" y="242" width="280" height="80" fill="#FFE8DA"/>
@@ -31,8 +31,8 @@
   <text x="424" y="280" font-family="Arial" font-size="14" fill="#6B7280">⏰ 30분 전</text>
 
   <!-- New notification 2 -->
-  <rect x="312" y="316" width="1096" height="120" rx="20" fill="#EEF4FD" stroke="#3B7D8E" stroke-width="3"/>
-  <circle cx="372" cy="376" r="32" fill="#2E5FA8"/>
+  <rect x="312" y="316" width="1096" height="120" rx="20" fill="#E1F5EE" stroke="#065F46" stroke-width="3"/>
+  <circle cx="372" cy="376" r="32" fill="#065F46"/>
   <text x="372" y="388" text-anchor="middle" font-family="Arial" font-size="26" fill="white">📚</text>
   <text x="424" y="356" font-family="Arial" font-size="22" font-weight="bold" fill="#111827">선생님이 칭찬했어요!</text>
   <text x="424" y="388" font-family="Arial" font-size="18" fill="#374151">"오늘 수업 시간에 잘 집중했어요! 👏"</text>

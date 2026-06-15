@@ -1,4 +1,4 @@
-<svg viewBox="0 0 390 844" xmlns="http://www.w3.org/2000/svg">
+﻿<svg viewBox="0 0 390 844" xmlns="http://www.w3.org/2000/svg">
   <!-- P-01 · ST-01 Hub (당사자 접근성 모드) · Mobile 390×844 -->
   <text x="8" y="12" font-family="Arial" font-size="9" fill="#9CA3AF">P-01 · ST-01 Hub (당사자 ui_mode=icon) · Mobile 390×844</text>
   <rect width="390" height="844" fill="#FFFBF8"/>
@@ -81,6 +81,6 @@
   <rect x="155" y="736" width="80" height="5" rx="2.5" fill="#D1D5DB"/>
   <!-- Accessibility annotation -->
   <rect x="16" y="760" width="358" height="48" rx="10" fill="#F0F8FA"/>
-  <text x="32" y="784" font-family="Arial" font-size="11" fill="#3B7D8E">♿ 탭 영역 최소 80×80px · 텍스트 20px 이상 · 고대비</text>
-  <text x="32" y="800" font-family="Arial" font-size="11" fill="#3B7D8E">버튼 56×56px 이상 · 음성 안내 지원 (TalkBack/VoiceOver)</text>
+  <text x="32" y="784" font-family="Arial" font-size="11" fill="#065F46">♿ 탭 영역 최소 80×80px · 텍스트 20px 이상 · 고대비</text>
+  <text x="32" y="800" font-family="Arial" font-size="11" fill="#065F46">버튼 56×56px 이상 · 음성 안내 지원 (TalkBack/VoiceOver)</text>
 </svg>

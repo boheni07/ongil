@@ -1,4 +1,4 @@
-<svg viewBox="0 0 390 844" xmlns="http://www.w3.org/2000/svg">
+﻿<svg viewBox="0 0 390 844" xmlns="http://www.w3.org/2000/svg">
   <!-- P-20 · ST-11 Person Settings · Mobile 390×844 -->
   <text x="8" y="12" font-family="Arial" font-size="9" fill="#9CA3AF">P-20 · ST-11 Person Settings · Mobile 390×844</text>
   <rect width="390" height="844" fill="#FFFFFF"/>
@@ -22,12 +22,12 @@
   <text x="100" y="194" font-family="Arial" font-size="12" fill="#6B7280">글자 크기, 색깔 바꾸기</text>
   <text x="100" y="216" font-family="Arial" font-size="14" font-weight="bold" fill="#E8724A">바꾸러 가기 →</text>
 
-  <rect x="16" y="264" width="358" height="120" rx="20" fill="#EEF4FD" stroke="#A8C4E4" stroke-width="2"/>
-  <circle cx="56" cy="324" r="28" fill="#3B7D8E"/>
+  <rect x="16" y="264" width="358" height="120" rx="20" fill="#E1F5EE" stroke="#9FE1CB" stroke-width="2"/>
+  <circle cx="56" cy="324" r="28" fill="#065F46"/>
   <text x="56" y="334" text-anchor="middle" font-family="Arial" font-size="24" fill="white">👤</text>
   <text x="100" y="308" font-family="Arial" font-size="18" font-weight="bold" fill="#111827">내 정보</text>
   <text x="100" y="330" font-family="Arial" font-size="12" fill="#6B7280">이름, 사진, 좋아하는 것</text>
-  <text x="100" y="352" font-family="Arial" font-size="14" font-weight="bold" fill="#3B7D8E">보러 가기 →</text>
+  <text x="100" y="352" font-family="Arial" font-size="14" font-weight="bold" fill="#065F46">보러 가기 →</text>
 
   <rect x="16" y="400" width="358" height="120" rx="20" fill="#F4EFFB" stroke="#C9B6E6" stroke-width="2"/>
   <circle cx="56" cy="460" r="28" fill="#6A43A8"/>

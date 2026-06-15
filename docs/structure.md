@@ -1,6 +1,6 @@
-# 폴더 구조 & 네이밍 컨벤션 — OnDol 플랫폼
+﻿# 폴더 구조 & 네이밍 컨벤션 — 온길 플랫폼
 
-> 버전: v1.0 | 작성일: 2026-06-14
+> 버전: v1.1 | 작성일: 2026-06-14 | 수정일: 2026-06-15
 > WBS 0.8 산출물. 기술 스택은 `10-tech-stack.md`, AI 협업 코딩 규칙은 향후 컨벤션 문서를 따른다.
 
 ## 1. 모노레포 최상위 구조
@@ -8,7 +8,7 @@
 pnpm workspaces 기반 모노레포 (WBS 0.9).
 
 ```
-ondol/
+ongil/
 ├── apps/
 │   ├── web/            # Next.js (App Router)
 │   └── mobile/         # React Native (Expo)

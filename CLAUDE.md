@@ -1,10 +1,10 @@
-# OnDol 프로젝트
+﻿# 온길 프로젝트
 
-## 하네스: OnDol B2C 웹/앱 서비스 개발
+## 하네스: 온길 B2C 웹/앱 서비스 개발
 
 **목표:** B2C 소비자 서비스의 요구사항 분석부터 구현, QA, 문서화까지 에이전트 팀이 협업하여 개발한다.
 
-**트리거:** OnDol 기능 개발, 서비스 구현, 코드 작성, 리뷰, 문서화 등 개발 관련 작업 요청 시 `ondol-dev` 스킬을 사용하라. 단순 질문이나 조언은 직접 응답 가능.
+**트리거:** 온길 기능 개발, 서비스 구현, 코드 작성, 리뷰, 문서화 등 개발 관련 작업 요청 시 `ondol-dev` 스킬을 사용하라. 단순 질문이나 조언은 직접 응답 가능.
 
 **변경 이력:**
 | 날짜 | 변경 내용 | 대상 | 사유 |
@@ -31,3 +31,5 @@
 | 2026-06-14 | 하네스 진화 — 전파 체크리스트 + WBS SSOT 통일 | skills/ondol-dev, skills/project-planning, agents/pm-planner | "설계 확정→파생문서 전파 누락" drift 2회 반복(진화 트리거) 대응. ondol-dev에 "설계 변경 전파 체크리스트(정합성 게이트)" 섹션 신설 — SSOT별 동기화 대상·4차원 fan-out 운영방식. WBS SSOT 포인터를 docs/08-wbs.md→08-wbs-v1.1.md로 통일 |
 | 2026-06-14 | WBS 파생자산 v1.1 재생성 + 요약표 공수 교정 | docs/08.xlsx, wbs-github-issues.csv, docs/09, scripts/gen-wbs-assets.py, docs/08-wbs-v1.1.md | v1.1 정본 기준 xlsx(WBS+Gantt COUNTIF/SUMIF)·CSV(58이슈)·가이드(21마일스톤) 재생성+생성기 보존(SSOT 직접 파싱). 검증 중 요약표 공수 사전오류 발견 — Phase 0(12.5→14.0)·11.5(6→7.5) 테스트작업 미반영분 교정, 총계 666.0→**665.5p-d**(전 작업행 실측) |
 | 2026-06-15 | 후속 3건 완료 — 와이어프레임·gh스크립트·TBD 권고안 | wireframes/(SVG 10+index), scripts/(gen-wbs-assets.py write_sh·import-wbs-github.sh), docs/16·02·05·README | ①동의 화면 SVG 10종 제작(웹63~67·모바일25~29, 총 96)+index.html 정합 ②생성기에 write_sh 추가→import-wbs-github.sh v1.1 재생성(이슈58·마일스톤21·라벨39, bash -n OK) ③법무/인프라 TBD 권고안 6건(docs/16 §2.2.1·2.2.2·3.2.1·4.1.1·5.3.1·7.1·8.3.1, 전부 🟡 확정 필요)·§9 표 #1·2·8·10·13·14 "권고안 있음" 갱신. designer·security-reviewer 병렬 |
+| 2026-06-15 | 브랜드 가이드 적용 — 서비스명 온길·컬러 정합화 | wireframes/(SVG 95종+index.html) | docs/BI/ONGIL_Brand_Guide.html 기준: ①서비스명 온돌→온길·OnDol→ONGIL·ondol.kr→ongil.kr (서비스명 문맥만, 등장인물 이름 이온돌 등 샘플 데이터는 유지) ②설명문 "생애기록 관리/통합"→"생애전주기 기록" ③태그라인 "기록으로 이어지는 삶의 여정"→"내 삶의 모든 길이 여기 있습니다" ④Primary #3B7D8E→#065F46, 선택상태 #EEF4FD→#E1F5EE·#4377C0/#3566B0→#0F6E56·#2E5FA8→#065F46·#A8C4E4→#9FE1CB 총 92개 파일 업데이트 |
+| 2026-06-15 | BI 가이드 적용 — 설계문서 전체 브랜드·컬러·정합화 | docs/02~18·structure.md·README·CLAUDE.md | ①모든 설계문서 서비스명·브랜드스토리 온돌→온길 일괄 치환 ②docs/07 디자인시스템 컬러 전면 교체: Primary Warm Teal(#3B7D8E 계열)→BI Deep Green(#065F46 계열 8단계), Warm Coral Amber→Accent 4종(Amber·Coral·Stone·Pebble), 마스터 슬로건 추가, Tailwind config 컬러 객체 교체 ③정합화: docs/12 §5.5/5.6 WBS ID TBD 해소(2.12·2.13·1.1.14·5.G.1), docs/14 WBS포인터 v1.1 정합, docs/16 저장암호화 구조확정 반영, README 브랜드스토리·BI 문서 인덱스 추가, structure.md v1.1 승격 |

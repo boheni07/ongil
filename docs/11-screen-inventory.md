@@ -1,4 +1,4 @@
-# 화면 인벤토리 (SSOT) — OnDol 플랫폼
+﻿# 화면 인벤토리 (SSOT) — 온길 플랫폼
 
 > 버전: v1.1 | 작성일: 2026-06-14
 > 화면 수의 단일 기준(Single Source of Truth). `06-information-architecture.md`(논리 IA), `08-wbs.md`(구현 작업), `wireframes/index.html`(미리보기)의 화면 수치가 단위 차이로 달라 보일 때 본 문서를 기준으로 한다.

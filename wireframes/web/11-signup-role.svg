@@ -1,4 +1,4 @@
-<svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg">
+﻿<svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg">
   <!-- A-03 · ST-09 Signup Role · Web 1440×900 -->
   <text x="8" y="14" font-family="Arial" font-size="10" fill="#9CA3AF">A-03 · ST-09 Signup · Role Select · Web 1440×900</text>
   <rect width="1440" height="900" fill="#F9FAFB"/>
@@ -6,15 +6,15 @@
   <!-- Top brand bar -->
   <rect width="1440" height="64" fill="#FFFFFF"/>
   <line x1="0" y1="64" x2="1440" y2="64" stroke="#E5E7EB"/>
-  <text x="40" y="42" font-family="Arial" font-size="20" font-weight="bold" fill="#3B7D8E">온돌</text>
-  <text x="86" y="42" font-family="Arial" font-size="13" fill="#6B7280">OnDol</text>
-  <text x="1400" y="42" text-anchor="end" font-family="Arial" font-size="13" fill="#3B7D8E">로그인</text>
+  <text x="40" y="42" font-family="Arial" font-size="20" font-weight="bold" fill="#065F46">온길</text>
+  <text x="86" y="42" font-family="Arial" font-size="13" fill="#6B7280">ONGIL</text>
+  <text x="1400" y="42" text-anchor="end" font-family="Arial" font-size="13" fill="#065F46">로그인</text>
 
   <!-- Step indicator -->
   <text x="720" y="120" text-anchor="middle" font-family="Arial" font-size="12" fill="#6B7280">STEP 1 / 3 · 역할 선택</text>
   <line x1="540" y1="138" x2="900" y2="138" stroke="#E5E7EB" stroke-width="3"/>
-  <line x1="540" y1="138" x2="660" y2="138" stroke="#3B7D8E" stroke-width="3"/>
-  <circle cx="540" cy="138" r="8" fill="#3B7D8E"/>
+  <line x1="540" y1="138" x2="660" y2="138" stroke="#065F46" stroke-width="3"/>
+  <circle cx="540" cy="138" r="8" fill="#065F46"/>
   <circle cx="720" cy="138" r="8" fill="#E5E7EB"/>
   <circle cx="900" cy="138" r="8" fill="#E5E7EB"/>
 
@@ -24,13 +24,13 @@
 
   <!-- 2x3 role cards -->
   <!-- Guardian (selected) -->
-  <rect x="380" y="260" width="220" height="200" rx="14" fill="#EEF4FD" stroke="#3B7D8E" stroke-width="2.5"/>
-  <circle cx="490" cy="310" r="32" fill="#3B7D8E"/>
+  <rect x="380" y="260" width="220" height="200" rx="14" fill="#E1F5EE" stroke="#065F46" stroke-width="2.5"/>
+  <circle cx="490" cy="310" r="32" fill="#065F46"/>
   <text x="490" y="318" text-anchor="middle" font-family="Arial" font-size="22" fill="white">👨‍👩‍👧</text>
   <text x="490" y="362" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#111827">보호자</text>
   <text x="490" y="384" text-anchor="middle" font-family="Arial" font-size="12" fill="#6B7280">당사자의 가족·후견인</text>
   <text x="490" y="400" text-anchor="middle" font-family="Arial" font-size="12" fill="#6B7280">생애기록 통합 관리</text>
-  <circle cx="490" cy="434" r="10" fill="#3B7D8E"/>
+  <circle cx="490" cy="434" r="10" fill="#065F46"/>
   <text x="490" y="439" text-anchor="middle" font-family="Arial" font-size="11" fill="white">✓</text>
 
   <!-- Person -->
@@ -53,7 +53,7 @@
 
   <!-- Teacher -->
   <rect x="380" y="480" width="220" height="200" rx="14" fill="#FFFFFF" stroke="#E5E7EB"/>
-  <circle cx="490" cy="530" r="32" fill="#2E5FA8"/>
+  <circle cx="490" cy="530" r="32" fill="#065F46"/>
   <text x="490" y="538" text-anchor="middle" font-family="Arial" font-size="22" fill="white">🎓</text>
   <text x="490" y="582" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#111827">특수교사</text>
   <text x="490" y="604" text-anchor="middle" font-family="Arial" font-size="12" fill="#6B7280">특수교육 교사</text>
@@ -83,6 +83,6 @@
   <!-- Buttons -->
   <rect x="380" y="800" width="200" height="52" rx="10" fill="#FFFFFF" stroke="#D1D5DB"/>
   <text x="480" y="832" text-anchor="middle" font-family="Arial" font-size="14" fill="#374151">← 뒤로</text>
-  <rect x="880" y="800" width="200" height="52" rx="10" fill="#3B7D8E"/>
+  <rect x="880" y="800" width="200" height="52" rx="10" fill="#065F46"/>
   <text x="980" y="832" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="white">다음 →</text>
 </svg>
