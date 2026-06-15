@@ -1,6 +1,6 @@
 ---
 name: project-planning
-description: OnDol 서비스의 프로젝트 기획·관리를 수행한다. 요구사항/설계 문서를 WBS로 분해하고 공수·우선순위·의존성·담당자·일정을 산정하며, GitHub Issues/Milestones/Projects 등록 자산(가이드·CSV·gh 스크립트)과 엑셀(WBS+Gantt) 을 생성한다. WBS 작성·작업분해·공수 산정·일정/간트·마일스톤·이슈 등록·담당자 배정 요청 시 반드시 이 스킬을 사용할 것. "WBS 만들어줘", "작업 분해해줘", "일정 짜줘", "이슈로 등록", "마일스톤", "담당자 배정", "간트 차트" 등의 표현에 트리거된다. 단, 요구사항 정의 자체는 requirement-analysis, 코드 구현은 implementation 스킬이 담당한다.
+description: 온길 서비스의 프로젝트 기획·관리를 수행한다. 요구사항/설계 문서를 WBS로 분해하고 공수·우선순위·의존성·담당자·일정을 산정하며, GitHub Issues/Milestones/Projects 등록 자산(가이드·CSV·gh 스크립트)과 엑셀(WBS+Gantt) 을 생성한다. WBS 작성·작업분해·공수 산정·일정/간트·마일스톤·이슈 등록·담당자 배정 요청 시 반드시 이 스킬을 사용할 것. "WBS 만들어줘", "작업 분해해줘", "일정 짜줘", "이슈로 등록", "마일스톤", "담당자 배정", "간트 차트" 등의 표현에 트리거된다. 단, 요구사항 정의 자체는 requirement-analysis, 코드 구현은 implementation 스킬이 담당한다.
 ---
 
 # project-planning — WBS · 일정 · 이슈/마일스톤 기획
